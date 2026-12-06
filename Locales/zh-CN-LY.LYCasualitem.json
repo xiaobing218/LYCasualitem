@@ -1,0 +1,32 @@
+{
+  "item": {
+    "LYCI_backpack": "双肩收纳背包",
+    "LYCI_backpackdsc": "带有肩带的收纳袋",
+    "LYCI_largecanteen": "大水壶",
+    "LYCI_largecanteendsc": "水壶的plus款，能够装下更多液体",
+    "LYCI_bundle": "收纳袋",
+    "LYCI_bundledsc": "植物纤维袋的plus版，比植物纤维袋更能装",
+    "LYCI_Centrifuge": "回旋离心机",
+    "LYCI_Centrifugedsc": "利用离心力高效分类液体的各个成分",
+    "LYCI_hemprope": "麻绳",
+    "LYCI_hempropedsc": "用3个纤维绳编制在一起的绳子，韧性和强度都很好",
+    "LYCI_liquidtank": "通用液体储罐",
+    "LYCI_liquidtankdsc": "用于大量储存液体的储罐",
+    "LYCI_meatjerky": "肉干",
+    "LYCI_meatjerkydsc": "烘烤风干制成的耐储存肉食",
+    "LYCI_sharp_steelpipe": "尖头钢管",
+    "LYCI_sharp_steelpipedsc": "一根结实的金属管，而且其中一端是尖锐的",
+    "LYCI_steelpipe": "钢管",
+    "LYCI_steelpipedsc": "一根结实的金属管，挥舞起来威力不俗",
+    "LYCI_strongbandage": "强效绷带",
+    "LYCI_strongbandagedsc": "效果多合一的绷带,比一般绷带的效果强5倍"
+  },
+    "building": {},
+    "moodle": {},
+    "other": {},
+    "log": {},
+    "command": {},
+    "option": {},
+    "liquid": {},
+    "title": {}
+}

@@ -1,0 +1,32 @@
+{
+  "item": {
+    "LYCI_backpack": "Backpack",
+    "LYCI_backpackdsc": "A storage bag with shoulder straps",
+    "LYCI_largecanteen": "Large Canteen",
+    "LYCI_largecanteendsc": "The plus version of the canteen, capable of holding more liquid",
+    "LYCI_bundle": "Storage bag",
+    "LYCI_bundledsc": "The plus version of the plant fiber bag, with greater capacity",
+    "LYCI_Centrifuge": "Centrifuge",
+    "LYCI_Centrifugedsc": "Efficiently separate the components of a liquid using centrifugal force",
+    "LYCI_hemprope": "Hemp Rope",
+    "LYCI_hempropedsc": "A rope braided from 3 fiber strands, with good toughness and strength",
+    "LYCI_liquidtank": "Universal Liquid Tank",
+    "LYCI_liquidtankdsc": "A tank for storing large amounts of liquid",
+    "LYCI_meatjerky": "Jerky",
+    "LYCI_meatjerkydsc": "Air-dried meat that keeps well",
+    "LYCI_sharp_steelpipe": "Sharpened Steel Pipe",
+    "LYCI_sharp_steelpipedsc": "A sturdy metal pipe with one sharp end",
+    "LYCI_steelpipe": "Steel Pipe",
+    "LYCI_steelpipedsc": "A sturdy metal pipe that packs a solid punch when swung",
+    "LYCI_strongbandage": "Potent Bandage",
+    "LYCI_strongbandagedsc": "An all-in-one bandage that is 5 times more effective than standard bandages"
+  },
+    "building": {},
+    "moodle": {},
+    "other": {},
+    "log": {},
+    "command": {},
+    "option": {},
+    "liquid": {},
+    "title": {}
+}
