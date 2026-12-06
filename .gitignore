@@ -10,3 +10,39 @@ Directory.Build.props
 .vs/
 *.suo
 *.user
+# Visual Studio / Rider 临时文件
+.vs/
+.idea/
+*.user
+*.suo
+
+# C# 编译产物
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# 如果你引用了游戏本体的 DLL 或 CCL 的 DLL，不要把它们传上去
+# 把下面的名字替换成你实际引用的 DLL 文件名
+Assembly-CSharp.dll
+CUCoreLib.dll
+UnityEngine.UIModule.dll
+UnityEngine.UI.dll
+UnityEngine.TilemapModule.dll
+UnityEngine.UnityWebRequestModule.dll
+UnityEngine.TextRenderingModule.dll
+UnityEngine.PhysicsModule.dll
+UnityEngine.InputModule.dll
+UnityEngine.InputLegacyModule.dll
+UnityEngine.IMGUIModule.dll
+UnityEngine.GridModule.dll
+UnityEngine.dll
+UnityEngine.CoreModule.dll
+Unity.TextMeshPro.dll
+Unity.RenderPipelines.Universal.Runtime.dll
+Unity.RenderPipelines.Core.Runtime.dll
+*.nupkg
+
+# 系统文件
+.DS_Store
+Thumbs.db
