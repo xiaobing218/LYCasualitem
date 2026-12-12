@@ -34,7 +34,7 @@ public static class ItemRegistrar
         RegisterRecipe(logger, "LYCI_Strongbandage", RecipeDefinitions.CreateStrongbandageRecipe());
 
         RegisterItem(logger, "LYCI_hemprope", "Images.hemprope.png", ItemDefinitions.CreateHempropeInfo());
-        RegisterRecipe(logger, "LYCI_Hemprope", RecipeDefinitions.CreateHempropeRecipe());
+        //RegisterRecipe(logger, "LYCI_Hemprope", RecipeDefinitions.CreateHempropeRecipe());
 
         RegisterItem(logger, "LYCI_backpack", "Images.backpack.png", ItemDefinitions.CreateBackpackInfo());
         RegisterRecipe(logger, "LYCI_Backpack", RecipeDefinitions.CreateBackpackRecipe());

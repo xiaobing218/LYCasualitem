@@ -151,6 +151,7 @@ public static class RecipeDefinitions
     };
 
     //-麻绳-配方
+    /*
     public static Recipe CreateHempropeRecipe() => new Recipe
     {
         INT = 4,
@@ -165,6 +166,7 @@ public static class RecipeDefinitions
         new RecipeItem(0f) { quality = new CraftingQuality("heatsource", 10f), destroyItem = false }
     }
     };
+    */
 
     //-双肩收纳背包-配方
     public static Recipe CreateBackpackRecipe() => new Recipe

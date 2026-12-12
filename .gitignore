@@ -46,3 +46,5 @@ Unity.RenderPipelines.Core.Runtime.dll
 # 系统文件
 .DS_Store
 Thumbs.db
+/StartGame.ps1
+/Release.ps1

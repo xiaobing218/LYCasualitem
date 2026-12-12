@@ -17,7 +17,7 @@ public static class ItemDefinitions
         category = "food",
         weight = 0.25f,
         value = 10,
-        tags = "meat,cangetwet", // 补充 tags
+        tags = "meat,cangetwet", 
         usable = true,
         decayMinutes = 0f,
         useAction = (body, item) =>
@@ -62,7 +62,6 @@ public static class ItemDefinitions
             KnockBack = 300f,
             Distance = 8f,
             ConditionLossOnHit = 0f
-            // 如果 ToolProperties 里有击退或距离字段，可以在这里补：Knockback = 2f, Distance = 6f
         }
     };
 
@@ -128,8 +127,6 @@ public static class ItemDefinitions
         usable = true,
         rec = new Recognition(0),
         tags = "cangetwet",
-
-        // 核心属性
         destroyAtZeroCondition = false, // 耐久归零不销毁
         scaleWeightWithCondition = true,// 重量随水量/耐久变化
         combineable = true,             // 允许液体合并
@@ -162,18 +159,12 @@ public static class ItemDefinitions
         value = 10,
         rec = new Recognition(0),
         tags = "cangetwet",
-
-        // 容器属性
         autoFill = false,
         destroyAtZeroCondition = false,
         scaleWeightWithCondition = true,
         combineable = true,
         LiquidMask = AssetLoader.LoadEmbeddedSprite("Images.Liquidtank_fill.png"),
-
-        // 核心：液体容量 5000ml
         capacity = 5000f
-
-        // 注：不需要配置 usable = true 和 useAction，因为它只是一个储罐，不是用来喝的
     };
 
     // ---- 7. 回旋离心机 (Centrifugal Spinner) ----
@@ -269,7 +260,7 @@ public static class ItemDefinitions
     {
         fullName = "LYCI_hemprope",
         description = "LYCI_hempropedsc",
-        category = "medicine", // JSON 写的是 medicine，如果游戏没这分类可改成 utility
+        category = "medicine",
         weight = 0.1f,
         value = 2,
         qualities = new List<CraftingQuality>
@@ -297,7 +288,7 @@ public static class ItemDefinitions
         decayMinutes = 0f,
         //wearableVisualOffset = (int)5f,
         wearSlotId = "back",
-        wearableArmor = 10f, // 如果有护甲属性可以填，旧 JSON 没有
+        wearableArmor = 1f,
 
         // 2. 容器属性
         Container = new ContainerProperties

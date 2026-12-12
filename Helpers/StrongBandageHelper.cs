@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Reflection;
 using UnityEngine;
-using CUCoreLib.Data; // 必须引入这个命名空间才能用 ItemInfo.UseLimb
+using CUCoreLib.Data;
 
 namespace LYCI.Helpers;
 
@@ -29,7 +29,7 @@ public static class StrongBandageHelper
                    ?? typeof(MinigameBase).GetProperty("main", BindingFlags.Public | BindingFlags.Static) as MemberInfo;
     }
 
-    // ✅ 关键修改：返回类型改为 ItemInfo.UseLimb
+    // 关键修改：返回类型改为 ItemInfo.UseLimb
     public static ItemInfo.UseLimb GetAction()
     {
         return (limb, item) =>
