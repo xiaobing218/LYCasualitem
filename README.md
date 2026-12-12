@@ -1,4 +1,4 @@
-# 流陨的实用物品 (LYCW's Practical Items)
+# 流陨的实用物品 (LY's Practical Items)
 
 这是一个为《Casualties Unknown》开发的 BepInEx 5 插件模组，基于 CUCoreLib 框架构建。
 基于 [Moss-Template](https://github.com/CNCUMC/Moss-Template) 项目模板开发。
