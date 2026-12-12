@@ -2,6 +2,7 @@
 
 这是一个为《Casualties Unknown》开发的 BepInEx 5 插件模组，基于 CUCoreLib 框架构建。
 基于 [Moss-Template](https://github.com/CNCUMC/Moss-Template) 项目模板开发。
+使用了DeepSeek协助开发
 
 ## 包含内容
 - 10+ 种自定义物品（食物、武器、容器、医疗物品等）
