@@ -142,8 +142,8 @@ public static class RecipeDefinitions
         result = new RecipeResult { id = "LYCI_strongbandage", amount = 1 },
         items = new List<RecipeItem>
     {
-        new RecipeItem(0.25f) { quality = new CraftingQuality("dressing", 0f), destroyItem = false },
-        new RecipeItem(0.25f) { quality = new CraftingQuality("dressing", 0f), destroyItem = false },
+        new RecipeItem(0.25f) { quality = new CraftingQuality("dressing", 0f)},
+        new RecipeItem(0.25f) { quality = new CraftingQuality("dressing", 0f)},
         new RecipeItem(0f) { quality = new CraftingQuality("opiate", 125f), isLiquid = true },
         new RecipeItem(100f) { specificId = "biochem", isLiquid = true },
         new RecipeItem(0f) { quality = new CraftingQuality("disinfectant", 125f), isLiquid = true }
