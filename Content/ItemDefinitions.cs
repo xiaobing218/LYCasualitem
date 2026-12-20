@@ -26,6 +26,7 @@ public static class ItemDefinitions
             body.happiness += 5f;
             body.stamina += 10f;
             item.condition -= 0.1f;
+            body.weightOffset += 0.5f;
             Sound.Play("eatCrunch", body.transform.position);
         },
         rec = new Recognition(0)
@@ -60,7 +61,7 @@ public static class ItemDefinitions
             StaminaUse = -5f,
             Piercing = true,
             KnockBack = 300f,
-            Distance = 8f,
+            Distance = 16f,
             ConditionLossOnHit = 0f
         }
     };
@@ -93,7 +94,7 @@ public static class ItemDefinitions
             StaminaUse = -5f,
             Piercing = true,
             KnockBack = 300f,
-            Distance = 8f,
+            Distance = 16f,
             ConditionLossOnHit = 0f
         }
     };
@@ -293,7 +294,7 @@ public static class ItemDefinitions
         // 2. 容器属性
         Container = new ContainerProperties
         {
-            Capacity = 45f,
+            Capacity = 50f,
             MaxWeightPerItem = 4f,
             EncumbranceReduction = 0f
         }
